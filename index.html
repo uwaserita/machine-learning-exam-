@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAT Machine Learning – Questions</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1b1f2a;--muted:#5d6577;--accent:#4f46e5;--border:#e3e6ef}
+@media (prefers-color-scheme:dark){:root{--bg:#12141b;--card:#1b1e28;--text:#eceef5;--muted:#9aa2b6;--accent:#8b85ff;--border:#2a2e3c}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:48px 20px}
+header{text-align:center;max-width:640px;margin-bottom:36px}
+h1{margin:0 0 8px;font-size:2rem}
+header p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));width:100%;max-width:720px}
+a.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:var(--accent);outline:none}
+.num{display:inline-flex;width:40px;height:40px;border-radius:12px;background:var(--accent);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px}
+.card h2{margin:0 0 6px;font-size:1.2rem}
+.card p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+.go{color:var(--accent);font-weight:600}
+footer{margin-top:40px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>CAT – Machine Learning</h1>
+  <p>Choose a question to open its notebook.</p>
+</header>
+<main class="grid">
+  <a class="card" href="CAT-ML.html">
+    <div class="num">1</div>
+    <h2>Question 1 – CAT-ML</h2>
+    <p>Data cleaning, feature transformation, K-Means and hierarchical clustering.</p>
+    <span class="go">Open →</span>
+  </a>
+  <a class="card" href="Question2.html">
+    <div class="num">2</div>
+    <h2>Question 2</h2>
+    <p>Notebook solution for the second question.</p>
+    <span class="go">Open →</span>
+  </a>
+</main>
+<footer>Keep index.html, CAT-ML.html and Question2.html in the same folder.</footer>
+</body>
+</html>
